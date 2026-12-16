@@ -1,0 +1,210 @@
+[
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3B",
+    "valid": true
+  },
+  {
+    "name": "Full input",
+    "command": "60 FF",
+    "tx": "02 04 01 41 60 FF 5B",
+    "rx": "02 12 41 01 70 41 00 00 00 00 00 00 00 00 00 00 00 00 32 00 C9",
+    "valid": true
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true
+  },
+  {
+    "name": "LINE A",
+    "command": "21 80 00 00",
+    "tx": "02 06 01 41 21 80 00 00 17",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3B",
+    "valid": true
+  },
+  {
+    "name": "Full input",
+    "command": "60 FF",
+    "tx": "02 04 01 41 60 FF 5B",
+    "rx": "02 12 41 01 70 41 00 00 00 00 00 00 00 00 00 00 00 00 32 00 C9",
+    "valid": true
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true
+  },
+  {
+    "observation": "Success"
+  },
+  {
+    "name": "LINE B",
+    "command": "21 80 20 00",
+    "tx": "02 06 01 41 21 80 20 00 F7",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 20 00 00 00 00 00 00 00 00 00 00 00 00 00 1B",
+    "valid": true
+  },
+  {
+    "name": "Full input",
+    "command": "60 FF",
+    "tx": "02 04 01 41 60 FF 5B",
+    "rx": "02 12 41 01 70 41 20 00 00 00 00 00 00 00 00 00 00 00 32 00 A9",
+    "valid": true
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true
+  },
+  {
+    "observation": "Success"
+  },
+  {
+    "name": "RGB A",
+    "command": "21 80 40 00",
+    "tx": "02 06 01 41 21 80 40 00 D7",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 40 00 00 00 00 00 00 00 00 00 00 00 00 00 FB",
+    "valid": true
+  },
+  {
+    "name": "Full input",
+    "command": "60 FF",
+    "tx": "02 04 01 41 60 FF 5B",
+    "rx": "02 12 41 01 70 41 40 00 00 00 00 00 00 00 00 00 00 00 32 00 89",
+    "valid": true
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true
+  },
+  {
+    "observation": "Success"
+  },
+  {
+    "name": "RGB B",
+    "command": "21 80 60 00",
+    "tx": "02 06 01 41 21 80 60 00 B7",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true
+  },
+  {
+    "name": "Full input",
+    "command": "60 FF",
+    "tx": "02 04 01 41 60 FF 5B",
+    "rx": "02 12 41 01 70 41 60 00 00 00 00 00 00 00 00 00 00 00 32 00 69",
+    "valid": true
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true
+  },
+  {
+    "observation": "Success"
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true
+  },
+  {
+    "name": "Full input",
+    "command": "60 FF",
+    "tx": "02 04 01 41 60 FF 5B",
+    "rx": "02 12 41 01 70 41 60 00 00 00 00 00 00 00 00 00 00 00 32 00 69",
+    "valid": true
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true
+  }
+]

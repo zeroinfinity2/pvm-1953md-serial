@@ -1,0 +1,63 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "started": "2026-12-16T14:31:18.201401-05:00",
+  "events": [
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "status": "OK",
+      "data": "12",
+      "elapsed_ms": 28.8
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "status": "OK",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 46.02
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "status": "OK",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 47.35
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "status": "OK",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.13
+    },
+    {
+      "observation": "normal"
+    },
+    {
+      "command": "41 01 04 07 80",
+      "tx": "02 07 01 41 41 01 04 07 80 EA",
+      "rx": "02 04 41 01 05 01 B4",
+      "status": "error",
+      "error": "Unexpected response 05, data 01"
+    },
+    {
+      "command": "41 01 04 08 00",
+      "tx": "02 07 01 41 41 01 04 08 00 69",
+      "rx": "02 04 41 01 05 01 B4",
+      "status": "error",
+      "error": "Unexpected response 05, data 01"
+    }
+  ],
+  "restore_required": true,
+  "restored": null,
+  "baseline": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+  "sub_control_baseline": "32 32 32 32",
+  "restore_payload": "41 01 04 08 00",
+  "restore_error": "Unexpected response 05, data 01",
+  "error": "Unexpected response 05, data 01"
+}

@@ -1,0 +1,119 @@
+{
+  "model": "PVM-1953MD",
+  "started": "2026-12-16T14:35:16.511053-05:00",
+  "port": "<redacted-serial-port>",
+  "events": [
+    {
+      "sample": 1,
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "status": "OK",
+      "data": "12",
+      "rx": "02 04 41 01 7E 12 2A",
+      "elapsed_ms": 29.17
+    },
+    {
+      "sample": 1,
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "status": "OK",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "elapsed_ms": 45.57
+    },
+    {
+      "sample": 1,
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "status": "OK",
+      "data": "32 32 32 32",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "elapsed_ms": 32.65
+    },
+    {
+      "sample": 1,
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "status": "OK",
+      "data": "9F 11 41 11 69 00",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "elapsed_ms": 28.84
+    },
+    {
+      "sample": 2,
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "status": "OK",
+      "data": "12",
+      "rx": "02 04 41 01 7E 12 2A",
+      "elapsed_ms": 28.26
+    },
+    {
+      "sample": 2,
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "status": "OK",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "elapsed_ms": 46.47
+    },
+    {
+      "sample": 2,
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "status": "OK",
+      "data": "32 32 32 32",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "elapsed_ms": 32.08
+    },
+    {
+      "sample": 2,
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "status": "OK",
+      "data": "9F 11 41 11 69 00",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "elapsed_ms": 28.59
+    },
+    {
+      "sample": 3,
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "status": "OK",
+      "data": "12",
+      "rx": "02 04 41 01 7E 12 2A",
+      "elapsed_ms": 29.18
+    },
+    {
+      "sample": 3,
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "status": "OK",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "elapsed_ms": 45.03
+    },
+    {
+      "sample": 3,
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "status": "OK",
+      "data": "32 32 32 32",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "elapsed_ms": 31.49
+    },
+    {
+      "sample": 3,
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "status": "OK",
+      "data": "9F 11 41 11 69 00",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "elapsed_ms": 28.73
+    }
+  ],
+  "preset_matches_previous": true,
+  "sub_control_matches_previous": true,
+  "preset_menu": "ON",
+  "picture_observation": "no"
+}

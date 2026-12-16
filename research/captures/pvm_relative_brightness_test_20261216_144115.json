@@ -1,0 +1,127 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "started": "2026-12-16T14:41:15.238280-05:00",
+  "events": [
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 28.76
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 48.0
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 32.59
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 44.43
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 30.62
+    },
+    {
+      "prompt": "Baseline picture and PRESET setting (must be ON; q cancels): ",
+      "observation": "ON"
+    },
+    {
+      "prompt": "Type TEST to send one relative brightness decrement: ",
+      "observation": "TEST"
+    },
+    {
+      "command": "47 04 00 F8",
+      "tx": "02 06 01 41 47 04 00 F8 75",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 28.13
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 F0 00 00 08 00 00 00 2B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 F0 00 00 08 00 00 00",
+      "elapsed_ms": 43.05
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.56
+    },
+    {
+      "prompt": "What changed physically? (q proceeds to restoration): ",
+      "observation": "Not sure"
+    },
+    {
+      "command": "47 04 00 08",
+      "tx": "02 06 01 41 47 04 00 08 65",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 25.72
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 F0 00 00 08 00 00 00 2B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 F0 00 00 08 00 00 00",
+      "elapsed_ms": 43.06
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.66
+    },
+    {
+      "prompt": "Confirm physical picture and PRESET ADJUST brightness match baseline, or describe differences: ",
+      "observation": "Bright in preset is 15"
+    }
+  ],
+  "baseline": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+    "6B": "32 32 32 32"
+  },
+  "write_outcome": "ACK",
+  "restoration": "readback_differs",
+  "after_test": {
+    "62 01": "01 08 00 08 00 08 F0 00 00 08 00 00 00",
+    "6B": "32 32 32 32"
+  },
+  "inverse_ack": true,
+  "final": {
+    "62 01": "01 08 00 08 00 08 F0 00 00 08 00 00 00",
+    "6B": "32 32 32 32"
+  },
+  "registers_match_baseline": false
+}

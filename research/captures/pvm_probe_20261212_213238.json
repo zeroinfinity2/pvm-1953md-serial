@@ -1,0 +1,221 @@
+[
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "arguments": "",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "elapsed_ms": 20.02,
+    "status": "OK",
+    "reply": "7E",
+    "data": "12",
+    "values": [
+      18
+    ]
+  },
+  {
+    "name": "Input config (A)",
+    "command": "60",
+    "arguments": "",
+    "tx": "02 03 01 41 60 5B",
+    "rx": "02 04 41 01 05 01 B4",
+    "elapsed_ms": 17.32,
+    "status": "NAK",
+    "reply": "05",
+    "data": "01",
+    "values": [
+      1
+    ]
+  },
+  {
+    "name": "Input config (B)",
+    "command": "60",
+    "arguments": "01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3B",
+    "elapsed_ms": 48.21,
+    "status": "OK",
+    "reply": "70",
+    "data": "01 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "values": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "Input config (C)",
+    "command": "60",
+    "arguments": "03",
+    "tx": "02 04 01 41 60 03 57",
+    "rx": "02 12 41 01 70 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3B",
+    "elapsed_ms": 47.44,
+    "status": "OK",
+    "reply": "70",
+    "data": "01 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "values": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "White balance",
+    "command": "61",
+    "arguments": "04",
+    "tx": "02 04 01 41 61 04 55",
+    "rx": "02 10 41 01 71 44 0A 58 0A F0 08 60 06 EC 08 00 06 28 0D",
+    "elapsed_ms": 47.45,
+    "status": "OK",
+    "reply": "71",
+    "data": "44 0A 58 0A F0 08 60 06 EC 08 00 06 28",
+    "values": [
+      68,
+      10,
+      88,
+      10,
+      240,
+      8,
+      96,
+      6,
+      236,
+      8,
+      0,
+      6,
+      40
+    ]
+  },
+  {
+    "name": "Picture presets",
+    "command": "62",
+    "arguments": "01",
+    "tx": "02 04 01 41 62 01 57",
+    "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+    "elapsed_ms": 34.35,
+    "status": "OK",
+    "reply": "72",
+    "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+    "values": [
+      1,
+      8,
+      0,
+      8,
+      0,
+      8,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "Sub controls (A)",
+    "command": "6B",
+    "arguments": "",
+    "tx": "02 03 01 41 6B 50",
+    "rx": "02 07 41 01 7B 32 32 32 32 74",
+    "elapsed_ms": 35.19,
+    "status": "OK",
+    "reply": "7B",
+    "data": "32 32 32 32",
+    "values": [
+      50,
+      50,
+      50,
+      50
+    ]
+  },
+  {
+    "name": "Sub controls (B)",
+    "command": "6B",
+    "arguments": "95",
+    "tx": "02 04 01 41 6B 95 BA",
+    "rx": "02 07 41 01 7B 32 32 32 32 74",
+    "elapsed_ms": 32.15,
+    "status": "OK",
+    "reply": "7B",
+    "data": "32 32 32 32",
+    "values": [
+      50,
+      50,
+      50,
+      50
+    ]
+  },
+  {
+    "name": "V Hold / Landing",
+    "command": "6C",
+    "arguments": "",
+    "tx": "02 03 01 41 6C 4F",
+    "rx": "02 04 41 01 7C 80 BE",
+    "elapsed_ms": 31.02,
+    "status": "OK",
+    "reply": "7C",
+    "data": "80",
+    "values": [
+      128
+    ]
+  },
+  {
+    "name": "Additional status",
+    "command": "6D",
+    "arguments": "11",
+    "tx": "02 04 01 41 6D 11 3C",
+    "rx": "02 06 41 01 7D 11 11 55 C4",
+    "elapsed_ms": 36.22,
+    "status": "OK",
+    "reply": "7D",
+    "data": "11 11 55",
+    "values": [
+      17,
+      17,
+      85
+    ]
+  },
+  {
+    "name": "Extended status",
+    "command": "6D",
+    "arguments": "FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 00 E1",
+    "elapsed_ms": 31.5,
+    "status": "OK",
+    "reply": "7D",
+    "data": "9F 11 41 11 55 00",
+    "values": [
+      159,
+      17,
+      65,
+      17,
+      85,
+      0
+    ]
+  }
+]

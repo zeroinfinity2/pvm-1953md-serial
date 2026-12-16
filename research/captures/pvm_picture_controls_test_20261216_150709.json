@@ -1,0 +1,1062 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "started": "2026-12-16T15:07:09.288912-05:00",
+  "events": [
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 10 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 10 00 00",
+      "elapsed_ms": 44.9
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 30.05
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 33.21
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 10 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 10 00 00",
+      "elapsed_ms": 34.23
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.94
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 32.84
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 17.33
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 10 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 10 00 00",
+      "elapsed_ms": 49.09
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 31.05
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 31.16
+    },
+    {
+      "prompt": "Confirm PRESET ON (type ON): ",
+      "observation": "ON"
+    },
+    {
+      "prompt": "Confirm menu CONTRAST is +1 (type 1, or q to stop): ",
+      "observation": "1"
+    },
+    {
+      "prompt": "Type RESTORE to return contrast to 0: ",
+      "observation": "RESTORE"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 29.77
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 10 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 10 00 00",
+      "elapsed_ms": 49.16
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 34.57
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.56
+    },
+    {
+      "command": "47 10 0F F0",
+      "tx": "02 06 01 41 47 10 0F F0 62",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 32.46
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 44.55
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.56
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.52
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.47
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 30.82
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 34.09
+    },
+    {
+      "prompt": "Confirm menu CONTRAST is 0 (type 0): ",
+      "observation": "0"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 28.89
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.82
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 31.35
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.44
+    },
+    {
+      "prompt": "CHROMA: enter current numeric menu value, s to skip, q to stop: ",
+      "observation": "0"
+    },
+    {
+      "prompt": "Type TEST to allow CHROMA +1: ",
+      "observation": "TEST"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 23.57
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.8
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 30.16
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 30.45
+    },
+    {
+      "command": "47 01 00 10",
+      "tx": "02 06 01 41 47 01 00 10 60",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 27.61
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 10 08 00 08 00 00 00 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 10 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 48.0
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.42
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.46
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 10 08 00 08 00 00 00 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 10 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.2
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.21
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 33.4
+    },
+    {
+      "prompt": "Enter menu CHROMA after adjustment (q to stop): ",
+      "observation": "1"
+    },
+    {
+      "prompt": "Type RESTORE to return CHROMA to its baseline: ",
+      "observation": "RESTORE"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 31.41
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 10 08 00 08 00 00 00 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 10 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 48.83
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.82
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.1
+    },
+    {
+      "command": "47 01 0F F0",
+      "tx": "02 06 01 41 47 01 0F F0 71",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 28.64
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.33
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.59
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.16
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 48.16
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 34.72
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 34.1
+    },
+    {
+      "prompt": "Enter restored menu CHROMA: ",
+      "observation": "0"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 32.51
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 44.58
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 31.71
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 30.7
+    },
+    {
+      "prompt": "PHASE: enter current numeric menu value, s to skip, q to stop: ",
+      "observation": "0"
+    },
+    {
+      "prompt": "Type TEST to allow PHASE +1: ",
+      "observation": "TEST"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 28.66
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.76
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 30.8
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 33.29
+    },
+    {
+      "command": "47 02 00 10",
+      "tx": "02 06 01 41 47 02 00 10 5F",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 29.34
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 10 08 00 00 00 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 10 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 44.84
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 33.18
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.77
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 10 08 00 00 00 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 10 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 33.57
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.92
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.96
+    },
+    {
+      "prompt": "Enter menu PHASE after adjustment (q to stop): ",
+      "observation": "1"
+    },
+    {
+      "prompt": "Type RESTORE to return PHASE to its baseline: ",
+      "observation": "RESTORE"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 27.59
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 10 08 00 00 00 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 10 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 44.92
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 33.1
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 31.87
+    },
+    {
+      "command": "47 02 0F F0",
+      "tx": "02 06 01 41 47 02 0F F0 70",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 32.22
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 46.15
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.11
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.12
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 33.92
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.25
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 32.22
+    },
+    {
+      "prompt": "Enter restored menu PHASE: ",
+      "observation": "0"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 31.11
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 47.0
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.09
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.75
+    },
+    {
+      "prompt": "APERTURE: enter current numeric menu value, s to skip, q to stop: ",
+      "observation": "0"
+    },
+    {
+      "prompt": "Type TEST to allow APERTURE +1: ",
+      "observation": "TEST"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 22.39
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.65
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 32.96
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.82
+    },
+    {
+      "command": "47 08 00 10",
+      "tx": "02 06 01 41 47 08 00 10 59",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 27.29
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 10 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 10 08 00 00 00",
+      "elapsed_ms": 43.83
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 33.36
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.99
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 10 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 10 08 00 00 00",
+      "elapsed_ms": 45.32
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 34.44
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.86
+    },
+    {
+      "prompt": "Enter menu APERTURE after adjustment (q to stop): ",
+      "observation": "1"
+    },
+    {
+      "prompt": "Type RESTORE to return APERTURE to its baseline: ",
+      "observation": "RESTORE"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 30.75
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 10 08 00 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 10 08 00 00 00",
+      "elapsed_ms": 45.92
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 32.65
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 30.73
+    },
+    {
+      "command": "47 08 0F F0",
+      "tx": "02 06 01 41 47 08 0F F0 6A",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 28.73
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 42.95
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 31.05
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.44
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 47.12
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.69
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 31.03
+    },
+    {
+      "prompt": "Enter restored menu APERTURE: ",
+      "observation": "0"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 32.3
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 49.09
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 27.95
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 32.96
+    },
+    {
+      "prompt": "VOLUME: enter current numeric menu value, s to skip, q to stop: ",
+      "observation": "0"
+    },
+    {
+      "prompt": "Type TEST to allow VOLUME +1: ",
+      "observation": "TEST"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 19.02
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.65
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.56
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.32
+    },
+    {
+      "command": "47 80 00 10",
+      "tx": "02 06 01 41 47 80 00 10 E1",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 26.29
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 10 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 10",
+      "elapsed_ms": 42.77
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 31.81
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 04 41 01 05 00 B5",
+      "reply": "05",
+      "data": "00",
+      "elapsed_ms": 30.95
+    }
+  ],
+  "results": [
+    {
+      "control": "CONTRAST",
+      "selector": "10",
+      "offset": 9,
+      "restored": true,
+      "osd_after": "0"
+    },
+    {
+      "control": "CHROMA",
+      "selector": "01",
+      "before": 0,
+      "changed_offsets": [
+        1
+      ],
+      "readback": {
+        "62 01": "01 08 10 08 00 08 00 00 00 08 00 00 00",
+        "6B": "32 32 32 32",
+        "6D FF": "9F 11 41 11 69 00"
+      },
+      "restored": true,
+      "offset": 1,
+      "raw_before": "0800",
+      "raw_after": "0810",
+      "osd_after": "1",
+      "osd_restored": "0",
+      "status": "verified"
+    },
+    {
+      "control": "PHASE",
+      "selector": "02",
+      "before": 0,
+      "changed_offsets": [
+        3
+      ],
+      "readback": {
+        "62 01": "01 08 00 08 10 08 00 00 00 08 00 00 00",
+        "6B": "32 32 32 32",
+        "6D FF": "9F 11 41 11 69 00"
+      },
+      "restored": true,
+      "offset": 3,
+      "raw_before": "0800",
+      "raw_after": "0810",
+      "osd_after": "1",
+      "osd_restored": "0",
+      "status": "verified"
+    },
+    {
+      "control": "APERTURE",
+      "selector": "08",
+      "before": 0,
+      "changed_offsets": [
+        7
+      ],
+      "readback": {
+        "62 01": "01 08 00 08 00 08 00 00 10 08 00 00 00",
+        "6B": "32 32 32 32",
+        "6D FF": "9F 11 41 11 69 00"
+      },
+      "restored": true,
+      "offset": 7,
+      "raw_before": "0000",
+      "raw_after": "0010",
+      "osd_after": "1",
+      "osd_restored": "0",
+      "status": "verified"
+    }
+  ],
+  "baseline": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 10 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "pending_write": "47 80 00 10",
+  "write_outcome": "ACK",
+  "final": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "contrast_restoration": "verified_serial",
+  "error": "ValueError('Unexpected inquiry: 6D FF')"
+}

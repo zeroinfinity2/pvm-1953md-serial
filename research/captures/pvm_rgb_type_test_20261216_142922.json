@@ -1,0 +1,54 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "events": [
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "valid": true
+    },
+    {
+      "command": "6D 10",
+      "tx": "02 04 01 41 6D 10 3D",
+      "rx": "02 05 41 01 7D 10 69 C3",
+      "valid": true
+    },
+    {
+      "observation": "A comp/int, b rgb/ext"
+    },
+    {
+      "command": "2F 65",
+      "tx": "02 04 01 41 2F 65 26",
+      "rx": "02 03 41 01 04 B7",
+      "valid": true
+    },
+    {
+      "command": "6D 10",
+      "tx": "02 04 01 41 6D 10 3D",
+      "rx": "02 05 41 01 7D 10 65 C7",
+      "valid": true
+    },
+    {
+      "observation": "A rgb/int, b rgb/ext"
+    },
+    {
+      "command": "2F 69",
+      "tx": "02 04 01 41 2F 69 22",
+      "rx": "02 03 41 01 04 B7",
+      "valid": true
+    },
+    {
+      "command": "6D 10",
+      "tx": "02 04 01 41 6D 10 3D",
+      "rx": "02 05 41 01 7D 10 69 C3",
+      "valid": true
+    },
+    {
+      "observation": "a comp/int, b rgb/ext"
+    }
+  ],
+  "started": "2026-12-16T14:28:03.563573-05:00",
+  "restore_ack": true,
+  "restored": true
+}

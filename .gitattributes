@@ -1,0 +1,3 @@
+* text=auto eol=lf
+research/captures/** -text
+research/experiments/** -text

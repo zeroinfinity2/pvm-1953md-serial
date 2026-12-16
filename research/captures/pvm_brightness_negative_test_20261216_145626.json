@@ -1,0 +1,158 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "started": "2026-12-16T14:56:26.546598-05:00",
+  "events": [
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 28.32
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 09 00 00 00 08 00 00 00 1A",
+      "reply": "72",
+      "data": "01 08 00 08 00 09 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.68
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.5
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 34.01
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 09 00 00 00 08 00 00 00 1A",
+      "reply": "72",
+      "data": "01 08 00 08 00 09 00 00 00 08 00 00 00",
+      "elapsed_ms": 44.99
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.34
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.45
+    },
+    {
+      "prompt": "Confirm PRESET is ON by typing ON (q cancels): ",
+      "observation": "ON"
+    },
+    {
+      "prompt": "Record current menu BRIGHT and picture appearance (q cancels): ",
+      "observation": "16"
+    },
+    {
+      "prompt": "Type TEST to allow one write and leave the resulting value in place: ",
+      "observation": "TEST"
+    },
+    {
+      "command": "47 04 0F F0",
+      "tx": "02 06 01 41 47 04 0F F0 6E",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 22.56
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 F0 00 00 08 00 00 00 2B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 F0 00 00 08 00 00 00",
+      "elapsed_ms": 43.28
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.85
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.05
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 F0 00 00 08 00 00 00 2B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 F0 00 00 08 00 00 00",
+      "elapsed_ms": 45.03
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 33.78
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.61
+    },
+    {
+      "prompt": "Record current menu BRIGHT and any visible change. Do not adjust it: ",
+      "observation": "15"
+    }
+  ],
+  "baseline": {
+    "62 01": "01 08 00 08 00 09 00 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "write_outcome": "ACK",
+  "final": {
+    "62 01": "01 08 00 08 00 08 F0 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "final_repeat": {
+    "62 01": "01 08 00 08 00 08 F0 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "stable": true,
+  "brightness_before": 16.0,
+  "brightness_after": 15.0,
+  "brightness_delta": -1.0,
+  "other_registers_unchanged": true,
+  "prediction_matches": true,
+  "restoration": "not_attempted"
+}

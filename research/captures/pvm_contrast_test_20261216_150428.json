@@ -1,0 +1,164 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "started": "2026-12-16T15:04:28.649684-05:00",
+  "events": [
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 28.96
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 46.27
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 31.38
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 32.9
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.59
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 33.09
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 33.67
+    },
+    {
+      "prompt": "Confirm PRESET is ON by typing ON (q cancels): ",
+      "observation": "ON"
+    },
+    {
+      "prompt": "Record current menu CONTRAST (q cancels): ",
+      "observation": "0"
+    },
+    {
+      "prompt": "Type TEST to allow one +1 contrast write: ",
+      "observation": "TEST"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 27.57
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 46.87
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 30.0
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 33.17
+    },
+    {
+      "command": "47 10 00 10",
+      "tx": "02 06 01 41 47 10 00 10 51",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 29.26
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 10 00 00 0B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 10 00 00",
+      "elapsed_ms": 45.04
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 34.61
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 32.76
+    }
+  ],
+  "baseline": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "expected": {
+    "62 01": "01 08 00 08 00 08 00 00 10 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "restoration": "stopped_unexpected_change",
+  "phase": "increase",
+  "write_outcome": "ACK",
+  "increase_outcome": "ACK",
+  "final": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 10 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "increase_readback": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 10 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "error": "ValueError('Increase ACK or readback mismatch; no inverse sent')"
+}

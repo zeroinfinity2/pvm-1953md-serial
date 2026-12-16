@@ -1,0 +1,40 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "started": "2026-12-16T15:20:56.063-05:00",
+  "settings": "9600 8E1, RTS asserted, no flow control",
+  "transmitted_bytes": 0,
+  "events": [
+    {
+      "time": "2026-12-16T15:20:56.090-05:00",
+      "elapsed_s": 0.027,
+      "kind": "stage_start",
+      "stage": "idle"
+    },
+    {
+      "time": "2026-12-16T15:21:09.557-05:00",
+      "elapsed_s": 13.494,
+      "kind": "stage_end",
+      "stage": "idle",
+      "observation": "RGB B Normal scan"
+    },
+    {
+      "time": "2026-12-16T15:21:10.561-05:00",
+      "elapsed_s": 14.498,
+      "kind": "stage_start",
+      "stage": "ordinary_menu"
+    },
+    {
+      "time": "2026-12-16T15:21:19.227-05:00",
+      "elapsed_s": 23.164,
+      "kind": "stage_end",
+      "stage": "ordinary_menu",
+      "observation": "q"
+    }
+  ],
+  "completed": false,
+  "finished": "2026-12-16T15:21:19.308-05:00",
+  "received_bytes": 0,
+  "raw_rx": "",
+  "valid_response_frames": []
+}

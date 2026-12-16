@@ -1,0 +1,368 @@
+[
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true,
+    "reply": "7E",
+    "data": "12"
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true,
+    "reply": "70",
+    "data": "01 60 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true,
+    "reply": "7D",
+    "data": "80 00"
+  },
+  {
+    "name": "Extended status",
+    "command": "6D FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 00 E1",
+    "valid": true,
+    "reply": "7D",
+    "data": "9F 11 41 11 55 00"
+  },
+  {
+    "name": "Tally ON",
+    "command": "29 35",
+    "tx": "02 04 01 41 29 35 5C",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true,
+    "reply": "04",
+    "data": ""
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true,
+    "reply": "7E",
+    "data": "12"
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true,
+    "reply": "70",
+    "data": "01 60 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 08 B4",
+    "valid": true,
+    "reply": "7D",
+    "data": "80 08"
+  },
+  {
+    "name": "Extended status",
+    "command": "6D FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 08 D9",
+    "valid": true,
+    "reply": "7D",
+    "data": "9F 11 41 11 55 08"
+  },
+  {
+    "action": "Tally ON",
+    "observation": "Success"
+  },
+  {
+    "name": "Tally OFF",
+    "command": "2A 35",
+    "tx": "02 04 01 41 2A 35 5B",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true,
+    "reply": "04",
+    "data": ""
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true,
+    "reply": "7E",
+    "data": "12"
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true,
+    "reply": "70",
+    "data": "01 60 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true,
+    "reply": "7D",
+    "data": "80 00"
+  },
+  {
+    "name": "Extended status",
+    "command": "6D FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 00 E1",
+    "valid": true,
+    "reply": "7D",
+    "data": "9F 11 41 11 55 00"
+  },
+  {
+    "action": "Tally OFF",
+    "observation": "Success"
+  },
+  {
+    "name": "Overscan ON",
+    "command": "29 36",
+    "tx": "02 04 01 41 29 36 5B",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true,
+    "reply": "04",
+    "data": ""
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true,
+    "reply": "7E",
+    "data": "12"
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true,
+    "reply": "70",
+    "data": "01 60 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 04 B8",
+    "valid": true,
+    "reply": "7D",
+    "data": "80 04"
+  },
+  {
+    "name": "Extended status",
+    "command": "6D FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 04 DD",
+    "valid": true,
+    "reply": "7D",
+    "data": "9F 11 41 11 55 04"
+  },
+  {
+    "action": "Overscan ON",
+    "observation": "Success"
+  },
+  {
+    "name": "Overscan OFF",
+    "command": "2A 36",
+    "tx": "02 04 01 41 2A 36 5A",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true,
+    "reply": "04",
+    "data": ""
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true,
+    "reply": "7E",
+    "data": "12"
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true,
+    "reply": "70",
+    "data": "01 60 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true,
+    "reply": "7D",
+    "data": "80 00"
+  },
+  {
+    "name": "Extended status",
+    "command": "6D FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 00 E1",
+    "valid": true,
+    "reply": "7D",
+    "data": "9F 11 41 11 55 00"
+  },
+  {
+    "action": "Overscan OFF",
+    "observation": "Success"
+  },
+  {
+    "name": "Underscan ON",
+    "command": "29 33",
+    "tx": "02 04 01 41 29 33 5E",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true,
+    "reply": "04",
+    "data": ""
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true,
+    "reply": "7E",
+    "data": "12"
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true,
+    "reply": "70",
+    "data": "01 60 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 02 BA",
+    "valid": true,
+    "reply": "7D",
+    "data": "80 02"
+  },
+  {
+    "name": "Extended status",
+    "command": "6D FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 02 DF",
+    "valid": true,
+    "reply": "7D",
+    "data": "9F 11 41 11 55 02"
+  },
+  {
+    "action": "Underscan ON",
+    "observation": "Success"
+  },
+  {
+    "name": "Underscan OFF",
+    "command": "2A 33",
+    "tx": "02 04 01 41 2A 33 5D",
+    "rx": "02 03 41 01 04 B7",
+    "valid": true,
+    "reply": "04",
+    "data": ""
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true,
+    "reply": "7E",
+    "data": "12"
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true,
+    "reply": "70",
+    "data": "01 60 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true,
+    "reply": "7D",
+    "data": "80 00"
+  },
+  {
+    "name": "Extended status",
+    "command": "6D FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 00 E1",
+    "valid": true,
+    "reply": "7D",
+    "data": "9F 11 41 11 55 00"
+  },
+  {
+    "action": "Underscan OFF",
+    "observation": "Success"
+  },
+  {
+    "name": "Remote status",
+    "command": "6E",
+    "tx": "02 03 01 41 6E 4D",
+    "rx": "02 04 41 01 7E 12 2A",
+    "valid": true,
+    "reply": "7E",
+    "data": "12"
+  },
+  {
+    "name": "Input status",
+    "command": "60 01",
+    "tx": "02 04 01 41 60 01 59",
+    "rx": "02 12 41 01 70 01 60 00 00 00 00 00 00 00 00 00 00 00 00 00 DB",
+    "valid": true,
+    "reply": "70",
+    "data": "01 60 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  {
+    "name": "Switch status",
+    "command": "6D 80",
+    "tx": "02 04 01 41 6D 80 CD",
+    "rx": "02 05 41 01 7D 80 00 BC",
+    "valid": true,
+    "reply": "7D",
+    "data": "80 00"
+  },
+  {
+    "name": "Extended status",
+    "command": "6D FF",
+    "tx": "02 04 01 41 6D FF 4E",
+    "rx": "02 09 41 01 7D 9F 11 41 11 55 00 E1",
+    "valid": true,
+    "reply": "7D",
+    "data": "9F 11 41 11 55 00"
+  }
+]

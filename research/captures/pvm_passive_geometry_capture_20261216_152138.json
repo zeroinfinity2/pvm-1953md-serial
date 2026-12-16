@@ -1,0 +1,92 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "started": "2026-12-16T15:21:38.135-05:00",
+  "settings": "9600 8E1, RTS asserted, no flow control",
+  "transmitted_bytes": 0,
+  "events": [
+    {
+      "time": "2026-12-16T15:21:38.162-05:00",
+      "elapsed_s": 0.027,
+      "kind": "stage_start",
+      "stage": "idle"
+    },
+    {
+      "time": "2026-12-16T15:21:50.442-05:00",
+      "elapsed_s": 12.307,
+      "kind": "stage_end",
+      "stage": "idle",
+      "observation": "RGB B, Normal scan"
+    },
+    {
+      "time": "2026-12-16T15:21:51.449-05:00",
+      "elapsed_s": 13.314,
+      "kind": "stage_start",
+      "stage": "ordinary_menu"
+    },
+    {
+      "time": "2026-12-16T15:21:59.579-05:00",
+      "elapsed_s": 21.444,
+      "kind": "stage_end",
+      "stage": "ordinary_menu",
+      "observation": ""
+    },
+    {
+      "time": "2026-12-16T15:22:00.586-05:00",
+      "elapsed_s": 22.451,
+      "kind": "stage_start",
+      "stage": "service_menu"
+    },
+    {
+      "time": "2026-12-16T15:22:36.407-05:00",
+      "elapsed_s": 58.272,
+      "kind": "stage_end",
+      "stage": "service_menu",
+      "observation": "106"
+    },
+    {
+      "time": "2026-12-16T15:22:42.451-05:00",
+      "elapsed_s": 64.317,
+      "kind": "stage_start",
+      "stage": "geometry_plus_one"
+    },
+    {
+      "time": "2026-12-16T15:22:51.280-05:00",
+      "elapsed_s": 73.145,
+      "kind": "stage_end",
+      "stage": "geometry_plus_one",
+      "observation": "107"
+    },
+    {
+      "time": "2026-12-16T15:22:52.286-05:00",
+      "elapsed_s": 74.152,
+      "kind": "stage_start",
+      "stage": "geometry_restored"
+    },
+    {
+      "time": "2026-12-16T15:23:03.980-05:00",
+      "elapsed_s": 85.846,
+      "kind": "stage_end",
+      "stage": "geometry_restored",
+      "observation": ""
+    },
+    {
+      "time": "2026-12-16T15:23:04.987-05:00",
+      "elapsed_s": 86.852,
+      "kind": "stage_start",
+      "stage": "exit_service_menu"
+    },
+    {
+      "time": "2026-12-16T15:23:20.259-05:00",
+      "elapsed_s": 102.125,
+      "kind": "stage_end",
+      "stage": "exit_service_menu",
+      "observation": ""
+    }
+  ],
+  "completed": true,
+  "finished": "2026-12-16T15:23:21.284-05:00",
+  "received_bytes": 0,
+  "raw_rx": "",
+  "valid_response_frames": []
+}

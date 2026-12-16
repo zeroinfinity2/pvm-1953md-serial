@@ -1,0 +1,305 @@
+{
+  "model": "PVM-1953MD",
+  "port": "<redacted-serial-port>",
+  "started": "2026-12-16T15:01:44.060219-05:00",
+  "events": [
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 28.21
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.92
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.91
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.83
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.65
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.8
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.9
+    },
+    {
+      "prompt": "Confirm PRESET is ON by typing ON (q cancels): ",
+      "observation": "ON"
+    },
+    {
+      "prompt": "Record current menu BRIGHT (q cancels): ",
+      "observation": "0"
+    },
+    {
+      "prompt": "Type TEST to allow one -20 brightness write: ",
+      "observation": "TEST"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 29.82
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 49.6
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.95
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.17
+    },
+    {
+      "command": "47 04 0E C0",
+      "tx": "02 06 01 41 47 04 0E C0 9F",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 31.42
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 06 C0 00 00 08 00 00 00 5D",
+      "reply": "72",
+      "data": "01 08 00 08 00 06 C0 00 00 08 00 00 00",
+      "elapsed_ms": 42.72
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 33.44
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 29.51
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 06 C0 00 00 08 00 00 00 5D",
+      "reply": "72",
+      "data": "01 08 00 08 00 06 C0 00 00 08 00 00 00",
+      "elapsed_ms": 43.23
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.56
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.95
+    },
+    {
+      "prompt": "Record menu BRIGHT and visible change (q leaves adjustment in place): ",
+      "observation": "-20"
+    },
+    {
+      "prompt": "Type RESTORE to allow one experimental +20 brightness write: ",
+      "observation": "RESTORE"
+    },
+    {
+      "command": "6E",
+      "tx": "02 03 01 41 6E 4D",
+      "rx": "02 04 41 01 7E 12 2A",
+      "reply": "7E",
+      "data": "12",
+      "elapsed_ms": 19.91
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 06 C0 00 00 08 00 00 00 5D",
+      "reply": "72",
+      "data": "01 08 00 08 00 06 C0 00 00 08 00 00 00",
+      "elapsed_ms": 45.86
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 29.32
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.36
+    },
+    {
+      "command": "47 04 01 40",
+      "tx": "02 06 01 41 47 04 01 40 2C",
+      "rx": "02 03 41 01 04 B7",
+      "reply": "04",
+      "data": "",
+      "elapsed_ms": 27.18
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 45.54
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 32.89
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 32.44
+    },
+    {
+      "command": "62 01",
+      "tx": "02 04 01 41 62 01 57",
+      "rx": "02 10 41 01 72 01 08 00 08 00 08 00 00 00 08 00 00 00 1B",
+      "reply": "72",
+      "data": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+      "elapsed_ms": 42.05
+    },
+    {
+      "command": "6B",
+      "tx": "02 03 01 41 6B 50",
+      "rx": "02 07 41 01 7B 32 32 32 32 74",
+      "reply": "7B",
+      "data": "32 32 32 32",
+      "elapsed_ms": 28.42
+    },
+    {
+      "command": "6D FF",
+      "tx": "02 04 01 41 6D FF 4E",
+      "rx": "02 09 41 01 7D 9F 11 41 11 69 00 CD",
+      "reply": "7D",
+      "data": "9F 11 41 11 69 00",
+      "elapsed_ms": 28.47
+    },
+    {
+      "prompt": "Record restored menu BRIGHT and picture appearance: ",
+      "observation": "0"
+    }
+  ],
+  "baseline": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "expected": {
+    "62 01": "01 08 00 08 00 06 C0 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "restoration": "verified",
+  "phase": "increase",
+  "write_outcome": "ACK",
+  "decrease_outcome": "ACK",
+  "final": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "decrease_readback": {
+    "62 01": "01 08 00 08 00 06 C0 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "decrease_repeat": {
+    "62 01": "01 08 00 08 00 06 C0 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "decrease_verified": true,
+  "increase_outcome": "ACK",
+  "increase_readback": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "final_repeat": {
+    "62 01": "01 08 00 08 00 08 00 00 00 08 00 00 00",
+    "6B": "32 32 32 32",
+    "6D FF": "9F 11 41 11 69 00"
+  },
+  "stable": true
+}
